@@ -55,7 +55,20 @@ See `.env.example`.
 ## Docs
 
 - [Architecture](./docs/ARCHITECTURE.md)
-- [Roadmap](./docs/ROADMAP.md)
+- [Roadmap (v0 MVP)](./docs/ROADMAP.md)
+- [v1 Roadmap](./docs/V1_ROADMAP.md) — next learning / solids / creativity phases
+
+## Branches
+
+| Branch | Role |
+|--------|------|
+| `main` | **v0** — launch this (tag `v0.1.0-mvp`) |
+| `v1` | Next phases & improvements (do not block v0 launch) |
+
+```bash
+git checkout main   # publish / hotfix
+git checkout v1     # build what’s next
+```
 
 ## Smoke checklist (publish)
 
@@ -71,6 +84,7 @@ See `.env.example`.
 
 ## Phase status
 
-**Phase 5 — Polish & publishing** (current / MVP): SFX, feedback, perf, meta, analytics hook, deploy configs.
+**v0 (main):** MVP published candidate — fold loop, 8 levels, Fold controls, deploy configs.  
+**v1 (branch `v1`):** post-launch learning modes, new solids, constrained creativity — see [docs/V1_ROADMAP.md](./docs/V1_ROADMAP.md).
 
-Tag when live: `v0.1.0-mvp`
+Tag: `v0.1.0-mvp`
