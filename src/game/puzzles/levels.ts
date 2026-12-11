@@ -1,0 +1,126 @@
+import type { PuzzleDef } from './types'
+
+/**
+ * MVP campaign — 8 cube-net levels.
+ * Add a level = append here (+ net file only if a new layout is required).
+ */
+export const LEVELS: PuzzleDef[] = [
+  {
+    id: 'level-01-first-fold',
+    order: 1,
+    netId: 'cube-cross',
+    title: 'First Fold',
+    difficulty: 1,
+    targetMode: 'closed-solid',
+    lockedHinges: ['h-FD', 'h-FL', 'h-FR', 'h-RB'],
+    skill: 'Mental rotation',
+    whyItMatters: 'Engineers and designers preview how a flat pattern becomes a 3D part.',
+    hints: [
+      'Select the free top flap, then press Fold (or drag it up).',
+      'You are closing one face of a package — same idea as folding a cardboard box.',
+    ],
+  },
+  {
+    id: 'level-02-pair',
+    order: 2,
+    netId: 'cube-cross',
+    title: 'Lid & Base',
+    difficulty: 1,
+    targetMode: 'closed-solid',
+    lockedHinges: ['h-FL', 'h-FR', 'h-RB'],
+    skill: 'Opposite faces',
+    whyItMatters: 'On real boxes, top and bottom are opposite — order of folds still matters.',
+    hints: [
+      'Fold the top flap, then the bottom flap.',
+      'Press Fold on each selected face if dragging feels awkward on a trackpad.',
+    ],
+  },
+  {
+    id: 'level-03-cross',
+    order: 3,
+    netId: 'cube-cross',
+    title: 'Cross Net',
+    difficulty: 1,
+    targetMode: 'closed-solid',
+    skill: 'Net → solid',
+    whyItMatters: 'Packaging designers choose nets so cardboard cuts waste less material.',
+    hints: [
+      'Fold sides first, then the back flap attached to the right side.',
+      'Every free flap needs a 90° fold — watch them snap.',
+    ],
+  },
+  {
+    id: 'level-04-tee',
+    order: 4,
+    netId: 'cube-t',
+    title: 'T Net',
+    difficulty: 2,
+    targetMode: 'closed-solid',
+    skill: 'Same solid, new pattern',
+    whyItMatters: 'One product can ship from many flat patterns — picking a good net saves cost.',
+    hints: [
+      'This is still a cube — only the flat layout changed (a T hexomino).',
+      'Fold the row flaps (left/right/back), then the stem (down, then the end flap).',
+      'Use Fold for the long stem — it is two hinges chained together.',
+    ],
+  },
+  {
+    id: 'level-05-zigzag',
+    order: 5,
+    netId: 'cube-z',
+    title: 'Zigzag Net',
+    difficulty: 2,
+    targetMode: 'closed-solid',
+    skill: 'Chain dependencies',
+    whyItMatters: 'In fabrication, later bends depend on earlier ones — sequence is a skill.',
+    hints: [
+      'Work outward from the center front face along the Z chain.',
+      'If a flap fights you, Fold the earlier hinge in the chain first.',
+    ],
+  },
+  {
+    id: 'level-06-halfway',
+    order: 6,
+    netId: 'cube-cross',
+    title: 'Finish the Sleeve',
+    difficulty: 2,
+    targetMode: 'closed-solid',
+    initialAngles: {
+      'h-FU': Math.PI / 2,
+      'h-FD': Math.PI / 2,
+    },
+    lockedHinges: ['h-FU', 'h-FD'],
+    skill: 'Partial assemblies',
+    whyItMatters: 'Assemblers often receive a part mid-fold — you complete the remaining bends.',
+    hints: ['Top and bottom are done — close the sides and the back flap.'],
+  },
+  {
+    id: 'level-07-tee-locked',
+    order: 7,
+    netId: 'cube-t',
+    title: 'T — Guided Stem',
+    difficulty: 2,
+    targetMode: 'closed-solid',
+    lockedHinges: ['h-FL', 'h-FR'],
+    skill: 'Constrained design',
+    whyItMatters: 'Fixtures lock some folds so workers only finish the free joints.',
+    hints: [
+      'Left and right are locked — fold the back, then the stem flaps.',
+      'Select the farthest stem flap and Fold it last.',
+    ],
+  },
+  {
+    id: 'level-08-zigzag-master',
+    order: 8,
+    netId: 'cube-z',
+    title: 'Zigzag Master',
+    difficulty: 3,
+    targetMode: 'closed-solid',
+    skill: 'Spatial planning',
+    whyItMatters: 'Architects, surgeons, and makers all simulate 3D from 2D plans before acting.',
+    hints: [
+      'Plan the whole chain before folding — start at the center, finish at the tips.',
+      'Double-click a flap (or press Fold) to snap it 0° ↔ 90°.',
+    ],
+  },
+]
