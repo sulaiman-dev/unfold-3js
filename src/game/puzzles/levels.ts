@@ -123,4 +123,65 @@ export const LEVELS: PuzzleDef[] = [
       'Double-click a flap (or press Fold) to snap it 0° ↔ 90°.',
     ],
   },
+  {
+    id: 'level-09-t-predict-fold',
+    order: 9,
+    netId: 'cube-t',
+    title: 'Fold What You Predicted',
+    difficulty: 2,
+    targetMode: 'closed-solid',
+    skill: 'Prediction → action',
+    whyItMatters:
+      'Pros preview the solid mentally, then execute — same loop as reading a cutting plan.',
+    hints: [
+      'You saw this T net in Predict mode — now close it with Fold.',
+      'Row first, then the stem (Down → Up).',
+    ],
+  },
+  {
+    id: 'level-10-one-locked-cross',
+    order: 10,
+    netId: 'cube-cross',
+    title: 'One Side Locked',
+    difficulty: 2,
+    targetMode: 'closed-solid',
+    lockedHinges: ['h-FL'],
+    skill: 'Work around constraints',
+    whyItMatters: 'Real builds have fixed edges — creativity is finishing what is still free.',
+    hints: [
+      'Left is locked shut — fold everything else to complete the cube.',
+      'Back still rides on the Right hinge.',
+    ],
+  },
+  {
+    id: 'level-11-tetra-first',
+    order: 11,
+    netId: 'tetrahedron-tri',
+    title: 'First Tetrahedron',
+    difficulty: 2,
+    targetMode: 'closed-solid',
+    lockedHinges: ['h-T0-T2', 'h-T0-T3'],
+    skill: 'New solid: tetrahedron',
+    whyItMatters:
+      'Tetrahedrons show up in molecular models, space frames, and packaging corners — four triangles, one tip.',
+    hints: [
+      'Two wings are locked — Fold the free bottom triangle up to close the tip.',
+      'The fold angle is steeper than a cube (~109° from flat).',
+    ],
+  },
+  {
+    id: 'level-12-tetra-full',
+    order: 12,
+    netId: 'tetrahedron-tri',
+    title: 'Close the Tip',
+    difficulty: 3,
+    targetMode: 'closed-solid',
+    skill: 'Triangular nets',
+    whyItMatters:
+      'Reading triangle nets builds the same skill as reading truss diagrams and pyramid packaging.',
+    hints: [
+      'Fold all three wings toward the center base.',
+      'Use Fold on each wing — order is flexible on this net.',
+    ],
+  },
 ]

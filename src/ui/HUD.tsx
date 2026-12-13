@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { track } from '../analytics/events'
+import { listPuzzles } from '../game/puzzles'
 import { useSessionStore } from '../state/sessionStore'
 import { primaryBtn, secondaryBtn } from './styles'
 
@@ -48,7 +49,7 @@ export function HUD() {
         </button>
         <div style={{ flex: 1, minWidth: 0, pointerEvents: 'none' }}>
           <div style={{ fontWeight: 700, fontSize: '1rem' }}>
-            {puzzle.order}. {puzzle.title}
+            {puzzle.order}/{listPuzzles().length}. {puzzle.title}
           </div>
           <div style={{ marginTop: 2, fontSize: '0.75rem', color: 'var(--accent)' }}>
             {skill ?? 'Spatial reasoning'}

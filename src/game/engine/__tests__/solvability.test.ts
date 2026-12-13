@@ -1,8 +1,12 @@
 import { describe, expect, it } from 'vitest'
-import { cubeCrossNet, cubeTNet, cubeZNet } from '../../nets'
+import { cubeCrossNet, cubeTNet, cubeZNet, tetrahedronNet } from '../../nets'
+import { TETRA_TARGET } from '../../nets/geom'
+import { assertFoldTree } from '../FoldGraph'
+import { findSharedEdge, faceById } from '../edges'
 import { PuzzleSession } from '../PuzzleSession'
+import type { Net } from '../../types'
 
-function snapAllToTarget(net: typeof cubeTNet) {
+function snapAllToTarget(net: Net) {
   const session = new PuzzleSession({ puzzleId: 'diag', net })
   for (const hinge of net.hinges) {
     const ok = session.setHingeAngle(hinge.id, hinge.targetAngle)
@@ -17,11 +21,21 @@ describe('net solvability', () => {
   })
 
   it('T-net is a solvable cube net (level 4)', () => {
-    // T hexomino is one of the 11 valid cube nets.
     expect(snapAllToTarget(cubeTNet).isSolved()).toBe(true)
   })
 
   it('Z-net is a solvable cube net', () => {
     expect(snapAllToTarget(cubeZNet).isSolved()).toBe(true)
+  })
+
+  it('tetrahedron net has valid tree, shared edges, and solves', () => {
+    expect(() => assertFoldTree(tetrahedronNet)).not.toThrow()
+    for (const hinge of tetrahedronNet.hinges) {
+      expect(hinge.targetAngle).toBeCloseTo(TETRA_TARGET, 5)
+      expect(
+        findSharedEdge(faceById(tetrahedronNet, hinge.faceA), faceById(tetrahedronNet, hinge.faceB)),
+      ).not.toBeNull()
+    }
+    expect(snapAllToTarget(tetrahedronNet).isSolved()).toBe(true)
   })
 })

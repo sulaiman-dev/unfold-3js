@@ -5,6 +5,11 @@ export const faceColors: Record<string, string> = {
   L: '#7eb6e8',
   R: '#e87c8a',
   B: '#9ad27a',
+  // Tetrahedron
+  T0: '#7dd3c0',
+  T1: '#e8c47c',
+  T2: '#7eb6e8',
+  T3: '#e87c8a',
 }
 
 export const FACE_DEFAULT = '#8a9aa8'

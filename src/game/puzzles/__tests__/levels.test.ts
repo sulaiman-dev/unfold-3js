@@ -10,10 +10,10 @@ import {
 } from '../index'
 
 describe('puzzle catalog', () => {
-  it('ships eight ordered levels', () => {
+  it('ships twelve ordered levels', () => {
     const levels = listPuzzles()
-    expect(levels).toHaveLength(8)
-    expect(levels.map((l) => l.order)).toEqual([1, 2, 3, 4, 5, 6, 7, 8])
+    expect(levels).toHaveLength(12)
+    expect(levels.map((l) => l.order)).toEqual([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12])
   })
 
   it('references only registered nets', () => {

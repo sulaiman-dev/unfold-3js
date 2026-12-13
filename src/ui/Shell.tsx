@@ -3,6 +3,7 @@ import { useUiStore } from '../state/uiStore'
 import { HUD } from './HUD'
 import { LevelSelect } from './LevelSelect'
 import { Onboarding } from './Onboarding'
+import { PredictMode } from './PredictMode'
 import { SettingsSheet } from './SettingsSheet'
 import { WinModal } from './WinModal'
 
@@ -27,6 +28,7 @@ export function Shell({ children }: ShellProps) {
       {screen === 'play' && <HUD />}
       {screen === 'play' && <WinModal />}
       {screen === 'select' && <LevelSelect />}
+      {screen === 'predict' && <PredictMode />}
       <SettingsSheet />
       <Onboarding />
     </div>

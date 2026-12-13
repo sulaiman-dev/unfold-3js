@@ -1,6 +1,6 @@
 import { create } from 'zustand'
 
-export type AppScreen = 'select' | 'play'
+export type AppScreen = 'select' | 'play' | 'predict'
 
 type UiState = {
   screen: AppScreen

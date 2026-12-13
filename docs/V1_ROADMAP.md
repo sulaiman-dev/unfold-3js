@@ -29,14 +29,13 @@ Do not block the v0 Netlify launch on v1 work.
 
 ## Phase A — Post-launch learning (1–2 weeks)
 
-Ship only after v0 is live and you’ve watched a few players.
-
-| Item | Why |
-|------|-----|
-| Predict mode | Show net → pick which solid (or “will this fold?”) |
-| Valid / invalid net quiz | Classic spatial-reasoning transfer |
-| Fold-order coach | Optional ghost arrows for struggling players |
-| End-of-level “skill card” | Recap what they practiced (mental rotation, nets, sequencing) |
+| Item | Status | Why |
+|------|--------|-----|
+| Predict mode | **Done (in progress on `v1`)** | Show net → pick solid / will it fold? |
+| Valid / invalid net quiz | **Done** (inside Predict) | Classic spatial-reasoning transfer |
+| End-of-level “skill card” | **Done** | Recap skill + why it matters |
+| +2 cube lesson levels | **Done** (levels 9–10) | Prediction→action, constraints |
+| Fold-order coach | Todo | Optional ghost arrows for struggling players |
 
 **Exit:** a learner can explain *why* a net works, not only fold it.
 
@@ -46,11 +45,11 @@ Ship only after v0 is live and you’ve watched a few players.
 
 Reuse `Net` / `PuzzleSession`; add nets as data.
 
-| Solid | Notes |
-|-------|--------|
-| Tetrahedron | 4 triangular faces — first non-cube |
-| Square pyramid | Familiar from packaging / roofs |
-| Triangular prism | Bridge toward “real boxes” |
+| Solid | Status | Notes |
+|-------|--------|--------|
+| Tetrahedron | **Done on `v1`** | Net + levels 11–12 + Predict drills |
+| Square pyramid | Todo | Familiar from packaging / roofs |
+| Triangular prism | Todo | Bridge toward “real boxes” |
 
 **Exit:** campaign mixes solids; engine stays face + hinge + fold tree.
 

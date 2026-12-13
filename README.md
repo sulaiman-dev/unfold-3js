@@ -55,8 +55,9 @@ See `.env.example`.
 ## Docs
 
 - [Architecture](./docs/ARCHITECTURE.md)
+- [Version status](./docs/VERSION_STATUS.md) — what’s built (v0/v1) + what’s pending
 - [Roadmap (v0 MVP)](./docs/ROADMAP.md)
-- [v1 Roadmap](./docs/V1_ROADMAP.md) — next learning / solids / creativity phases
+- [v1 Roadmap](./docs/V1_ROADMAP.md) — learning / solids / creativity phases
 
 ## Branches
 

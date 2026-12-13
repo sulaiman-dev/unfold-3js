@@ -14,6 +14,7 @@ export function LevelSelect() {
   const playPuzzle = useSessionStore((s) => s.playPuzzle)
   const resumeActive = useSessionStore((s) => s.resumeActive)
   const openSettings = useUiStore((s) => s.openSettings)
+  const setScreen = useUiStore((s) => s.setScreen)
 
   const doneCount = completed.length
 
@@ -53,6 +54,27 @@ export function LevelSelect() {
             Settings
           </button>
         </header>
+
+        <button
+          type="button"
+          onClick={() => setScreen('predict')}
+          style={{
+            ...overlayPanel,
+            textAlign: 'left',
+            cursor: 'pointer',
+            color: 'inherit',
+            touchAction: 'manipulation',
+            borderColor: 'rgba(232, 196, 124, 0.35)',
+          }}
+        >
+          <div style={{ fontSize: '0.75rem', color: 'var(--accent-warm)', fontWeight: 700 }}>
+            New in v1
+          </div>
+          <div style={{ marginTop: 6, fontWeight: 800, fontSize: '1.05rem' }}>Predict mode</div>
+          <div style={{ marginTop: 4, fontSize: '0.8rem', color: 'var(--muted)' }}>
+            Look at a net → guess the solid. Trains spatial judgment without folding.
+          </div>
+        </button>
 
         {active && isUnlocked(active.puzzleId) && (
           <div style={{ ...overlayPanel, display: 'flex', flexDirection: 'column', gap: 12 }}>
